@@ -1,0 +1,11 @@
+[
+  "tests/test_feed.py::test_city_aliases_ignore_case",
+  "tests/test_feed.py::test_dedupe_ignores_case_and_tracking_params",
+  "tests/test_feed.py::test_min_years_takes_the_lowest_number",
+  "tests/test_search.py::test_fresher_only_flag",
+  "tests/test_search.py::test_min_years_formats",
+  "tests/test_search.py::test_search_city_alias",
+  "tests/test_search.py::test_search_city_and_role_case_insensitive",
+  "tests/test_search.py::test_search_matches_fresher_feed_when_no_filters",
+  "tests/test_search.py::test_search_sorted_newest_first"
+]
