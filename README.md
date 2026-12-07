@@ -1,4 +1,4 @@
-# beep-job-feed
+# job-feed-starter (practice repo for a hiring task)
 
 # Job Feed (Beep hiring task, backend track)
 
